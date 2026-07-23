@@ -1,4 +1,4 @@
-# Hi, I'm Amish Bemelkhedkar 👋
+# Hi, I'm Amish Bemelkhedkar 
 
 ### Machine Learning / AI Engineer · M.Tech, NIT Goa
 
@@ -8,7 +8,7 @@ My M.Tech thesis dug into a hard, practical problem: how do you specialize a 7B-
 
 ---
 
-### 🔧 What I work with
+###  What I work with
 
 **ML & LLMs:** PyTorch · Hugging Face Transformers · PEFT (LoRA / QLoRA) · LLM fine-tuning · multi-task learning · static analysis (Tree-sitter / AST)
 
@@ -20,7 +20,7 @@ My M.Tech thesis dug into a hard, practical problem: how do you specialize a 7B-
 
 ---
 
-### 🚀 Featured work
+###  Featured work
 
 **[Fine-Tuning LLMs for Functional Code Generation](https://github.com/Amish098/FineTuning_LLM_For_Functional_Paradigm)** — *M.Tech Thesis*
 Diagnosed catastrophic forgetting in a 7B LLM (a functional-only fine-tune collapsed base performance to **2.47%**) and recovered it with a multi-task learning curriculum. Built a sandboxed execution environment for untrusted model code and a Tree-sitter AST pipeline scoring logical complexity, immutability, and side-effect density.
@@ -33,13 +33,13 @@ Diagnosed catastrophic forgetting in a 7B LLM (a functional-only fine-tune colla
 
 ---
 
-### 📚 Currently
+###  Currently
 
 Focused on **applied AI/ML and ML systems engineering** — LLM fine-tuning, evaluation, and building things that hold up in production.
 
 ---
 
-### 📫 Reach me
+###  Reach me
 
 [![Email](https://img.shields.io/badge/Email-bemelkhedkara%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:bemelkhedkara@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amish-bemelkhedkar-466b8a1a2/)
