@@ -10,7 +10,7 @@ My M.Tech thesis dug into a hard, practical problem: how do you specialize a 7B-
 
 ###  What I work with
 
-**ML & LLMs:** PyTorch · Hugging Face Transformers · PEFT (LoRA / QLoRA) · LLM fine-tuning · multi-task learning · static analysis (Tree-sitter / AST)
+**ML & LLMs:** PyTorch · Hugging Face Transformers · PEFT (LoRA / QLoRA) · LLM fine-tuning ·
 
 **Languages:** Python · C · Java
 
