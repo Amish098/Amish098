@@ -35,7 +35,7 @@ Diagnosed catastrophic forgetting in a 7B LLM (a functional-only fine-tune colla
 
 ###  Currently
 
-Focused on **applied AI/ML and ML systems engineering** — LLM fine-tuning, evaluation, and building things that hold up in production.
+Focused on **applied AI/ML and ML systems engineering** — LLM fine-tuning and evaluation.
 
 ---
 
