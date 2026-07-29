@@ -4,7 +4,7 @@
 
 I build reliable, well-engineered ML systems — with a focus on **large language models**: fine-tuning, evaluation, and the infrastructure that makes model outputs trustworthy.
 
-My M.Tech thesis dug into a hard, practical problem: how do you specialize a 7B-parameter LLM for a new task **without** degrading the reasoning ability it already has. Along the way I built sandboxed environments to safely run untrusted model-generated code and static-analysis pipelines to actually score the outputs.
+My M.Tech thesis looks into practical problem: how do you specialize a 7B-parameter LLM for a new task **without** degrading the reasoning ability it already has. Along the way I built sandboxed environments to safely run untrusted model-generated code and static-analysis pipelines to actually score the outputs.
 
 ---
 
